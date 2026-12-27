@@ -1,0 +1,6 @@
+{
+  "name": "Kotha",
+  "description": "A responsive pure HTML, CSS, and JavaScript conversational web app with real-time multi-tab messaging, friend requests, group chats, emoji reactions, custom nicknames, profile customization, and user blocking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
